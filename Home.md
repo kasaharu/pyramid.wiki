@@ -3,4 +3,5 @@
 
 # 追加したパッケージ
 
-- xxx
+- stylelint
+- stylelint-config-standard
