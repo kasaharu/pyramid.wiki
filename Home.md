@@ -5,3 +5,4 @@
 
 - stylelint
 - stylelint-config-standard
+- Prettier
