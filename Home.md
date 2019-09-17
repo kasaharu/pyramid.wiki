@@ -6,3 +6,6 @@
 - stylelint
 - stylelint-config-standard
 - Prettier
+
+# プロジェクト
+- [Canaria](https://github.com/kasaharu/pyramid/wiki/Canaria)
